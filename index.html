@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Dia Especial ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+
+    body{
+      background: linear-gradient(135deg,#FF007F);
+      min-height:100vh;
+      color:white;
+      text-align:center;
+      overflow-x:hidden;
+    }
+
+    section{
+      min-height:100vh;
+      padding:40px 20px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+    }
+
+    h1,h2{font-family:'Great Vibes',cursive}
+
+    h1{font-size:60px}
+    h2{font-size:45px}
+
+    p{font-size:18px;max-width:700px;margin:15px auto}
+
+    /* ---------- ENTRADA ---------- */
+
+    #entrada{
+      position:fixed;
+      inset:0;
+      background: linear-gradient(135deg,#ff4d79,#ff9a9e);
+      z-index:9999;
+      overflow:hidden;
+    }
+
+    .baloes{
+      position:absolute;
+      inset:0;
+    }
+
+    .balao{
+      position:absolute;
+      width:60px;
+      height:80px;
+      background:white;
+      border-radius:50% 50% 45% 45%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:#ff4d79;
+      font-weight:bold;
+      font-size:22px;
+      cursor:pointer;
+      bottom:-100px;
+      animation: subir linear infinite;
+      user-select:none;
+    }
+
+    .balao::after{
+      content:'';
+      position:absolute;
+      bottom:-20px;
+      width:2px;
+      height:20px;
+      background:white;
+    }
+
+    @keyframes subir{
+      from{transform:translateY(0)}
+      to{transform:translateY(-120vh)}
+    }
+
+    .hidden{display:none}
+
+    /* ---------- SITE ---------- */
+
+    .heart{
+      position:fixed;
+      font-size:20px;
+      animation:fall 6s linear infinite;
+    }
+
+    @keyframes fall{
+      0%{top:-10%}
+      100%{top:110%}
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- TELA DE ENTRADA -->
+<div id="entrada">
+  <section>
+    <h1>20 anos 🎂</h1>
+    <p>Estoure todos os balões para liberar sua surpresa 🎁</p>
+  </section>
+  <div class="baloes" id="baloes"></div>
+</div>
+
+<!-- SITE PRINCIPAL -->
+<div id="site" class="hidden">
+
+<section>
+  <h1>Feliz Aniversário</h1>
+  <h2>Meuu amoor ❤️</h2>
+  <p>Preparei essa surpresa com todo meu carinho pra você.
+    iniciando essa surpresinha que comecei dia 23/02.
+  </p>
+</section>
+
+<section>
+  <h2>Nossa História 💑</h2>
+  <p>Em apenas pouco tempo, você transformou meus dias, trouxe alegria, amor e paz para minha vida. Quem diria que um dia a gente ia ficar juntos né, uma das melhores 
+    coisas foi conhecer você, me apoixonei por você antes mesmo da gente se falar kkkkk, acho que já contei isso pra você né gatinha, desde o tempo que lhe vi nas barracas, 
+    a gente tinha leves olhares, me lembro muito bem disso. E com um belo tempo depois começamos a conversar kkkkkk, ficamos cada dia conversando mais, até que teve um tempo 
+    que vc me chamou pra eu ir pra sua casa pra gente pegar um "vento" kkkkk, e a partir disso, estavamos ficando cada vez mais próximos, a gente estava começando a se ver todo 
+    fim de semana, todos os domingos indo a igrejaaa, tbem tinhamos nossa vida de atleta num é mesmo, comecei a correr por causa de você, que me fez fazer isso kkkkk. Até que 
+    teve um dia que a gente foi a missa de manhã e quando acabou fomos pra sua avó, quando a gente estava saindo da casa da sua avó se abraçamos e comecei dar beijinhos em você,
+    até que saiu o beijo nosso tão esperadooo kkkkkk, confesso que o coração começou bater até mais rápido kkkkkk, e depos disso a gente começou a ficar mais, começamos a sair mais, 
+    ter nossos momentos, até se assumimos no instagram haha, ameeii, ficamos famosooossss! Mas é isso, isso é um pouquinho do que vivemos já juntoss, se fosse pra falar tudo, passaria
+    o dia digitandooo. Beijinhoss, agora fique com alguns momentos que registramossss.
+  </p>
+  
+</section>
+
+<section>
+  <h2>Nossos Cantinho 📸</h2>
+
+  <div class="galeria">
+
+    <img src="foto.jpeg" class="foto">
+    <img src="foto1.jpeg" class="foto">
+    <img src="foto2.jpeg" class="foto">
+    <img src="foto3.jpeg" class="foto">
+    <img src="foto4.jpeg" class="foto">
+    <img src="foto5.jpeg" class="foto">
+    <img src="foto6.jpeg" class="foto">
+    <img src="foto7.jpeg" class="foto">
+    <img src="foto8.jpeg" class="foto">
+    <img src="foto9.jpeg" class="foto">
+    <img src="foto10.jpeg" class="foto">
+    <img src="foto11.jpeg" class="foto">
+    <img src="foto12.jpeg" class="foto">
+    <img src="foto13.jpeg" class="foto">
+    <img src="foto14.jpeg" class="foto">
+    <img src="foto15.jpeg" class="foto">
+    <img src="foto16.jpeg" class="foto">
+
+
+  </div>
+
+</section>
+
+<section>
+
+<section>
+
+<h2>Nossos momentos 🎥</h2>
+
+<div class="videos">
+
+  <video class="video" controls>
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <video class="video" controls>
+    <source src="video2.mp4" type="video/mp4">
+  </video>
+
+  <video class="video" controls>
+    <source src="video3.mp4" type="video/mp4">
+  </video>
+
+   <video class="video" controls>
+    <source src="video4.mp4" type="video/mp4">
+  </video>
+
+   <video class="video" controls>
+    <source src="video5.mp4" type="video/mp4">
+  </video>
+
+</div>
+
+</section>
+
+
+
+<section>
+  <h2>Mensagem Final 💌</h2>
+  <p>Então é hoje que é seu grande dia, seu Aniversáriooooo, que essa nova fase venha cheia de felicidade, saúde, sonhos realizados e muito amor. Espero que nessa sua nova fase
+    você tomeee mais banhooo néee, que tá precisandooo, hahaa brincadeirinhaa, você é muito xelosaaaa. Eu lhe desejo todas as coisas boas na sua vidaaa, que Papai do céu sempre lhe 
+    abençoe, que você consiga realizar todos seus sonhos, minha futura nutricionista. Agoraa ela é uma crocheteiraa adquiriu uma nova habilidade hehehe. Espero que você seja muito 
+    muito feliz, enclusivee comigoooo. Iannaa, você é luz por onde passa, e eu te admiro demais: pelo jeito que cuida de tudo, pelo seu carinho, pelo seu sorriso que ilumina meus dias.
+     Obrigado por todos os momentos incríveis, cheios de risadas, conversas, zoeiras e momentos que nunca vou esquecer. No dia do seu Aniversário irá ter uma surpresinha espero que você gostee,
+     quero dá muitos presentes pra você aindaaa, beijossss!
+  </p>
+  <p>Felizzzz vidaaa, meu bemmm ❤️</p>
+</section>
+
+</div>
+
+<script>
+  const total = 20;
+  let atual = 1;
+  let estourados = 0;
+  const baloes = document.getElementById("baloes");
+
+  function criarBalao(numero){
+    const b = document.createElement("div");
+    b.className = "balao";
+    b.style.left = Math.random()*80 + 10 + "vw";
+    b.style.animationDuration = (Math.random()*3 + 10) + "s";;
+    b.textContent = numero;
+
+    b.onclick = () => {
+      b.style.transform = "scale(0)";
+      b.style.transition = "0.3s";
+      setTimeout(()=>b.remove(),300);
+      estourados++;
+
+      if(estourados === total){
+        document.getElementById("entrada").style.display="none";
+        document.getElementById("site").classList.remove("hidden");
+        document.body.style.overflowY = "auto";
+        iniciarCoracoes();
+      }
+    }
+
+    baloes.appendChild(b);
+  }
+
+  function iniciarBaloes(){
+    const intervalo = setInterval(() => {
+      if(atual <= total){
+        const quantidade = 1;
+
+        for(let i=0;i<quantidade;i++){
+          if(atual <= total){
+            criarBalao(atual);
+            atual++;
+          }
+        }
+      } else {
+        clearInterval(intervalo);
+      }
+    }, 900);
+  }
+
+   iniciarBaloes();
+
+  function iniciarCoracoes(){
+    setInterval(()=>{
+      const heart = document.createElement("div");
+      heart.className="heart";
+      heart.innerHTML="❤️";
+      heart.style.left = Math.random()*100+"vw";
+      document.body.appendChild(heart);
+      setTimeout(()=>heart.remove(),6000);
+    },300);
+  }
+</script>
+
+</body>
+</html>
